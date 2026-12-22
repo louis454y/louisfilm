@@ -28,6 +28,12 @@
     { id: 'F3M56WMArdA', title: 'Video Publicitario — Productor Musical', category: 'comercial', year: '2026' },
     { id: '4-5_E_5l_6M', title: 'Video Publicitario — Peluquería', category: 'comercial', year: '2026' },
     { id: 'MOE5XQrHFMk', title: 'Jornada de Siembra — Colegio San José', category: 'comercial', year: '2026' },
+
+    // —— Nuevos Shorts Comerciales 2026 ——
+    { id: 'CmP3FCB5RFw', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
+    { id: '2ZQKI2e403A', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
+    { id: 'qfJhQyA2yfI', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
+    { id: 'FGAwW_6bqRg', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
    
 
     // —— Nuevos videos Documentales / Narrativos ——
