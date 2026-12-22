@@ -21,13 +21,7 @@
     { id: 'ua2McpfIZ-0', title: 'Historia Visual Experimental', category: 'cortometraje', year: '2026' },
     { id: 'fU7GpZLe9WY', title: 'Drama Cinematográfico', category: 'cortometraje', year: '2026' },
     
-    // —— Nuevos videos Comercial ——
-    { id: '2HglvFpjr7E', title: 'Atlántico Vivero — Video Corporativo', category: 'comercial', year: '2026' },
-    { id: 'ID8V3ozsg4U', title: 'Diseño de Paisajismo y Jardinería', category: 'comercial', year: '2026' },
-    { id: 'mO7NnPFTQ_w', title: 'Siembra de Palmera Cica', category: 'comercial', year: '2026' },
-    { id: 'F3M56WMArdA', title: 'Video Publicitario — Productor Musical', category: 'comercial', year: '2026' },
-    { id: '4-5_E_5l_6M', title: 'Video Publicitario — Peluquería', category: 'comercial', year: '2026' },
-    { id: 'MOE5XQrHFMk', title: 'Jornada de Siembra — Colegio San José', category: 'comercial', year: '2026' },
+
 
     // —— Nuevos Shorts Comerciales 2026 ——
     { id: 'CmP3FCB5RFw', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
@@ -36,6 +30,15 @@
     { id: 'FGAwW_6bqRg', title: 'Video Comercial 2026', category: 'comercial', year: '2026' },
    
 
+    // —— Nuevos videos Comercial ——
+    { id: '2HglvFpjr7E', title: 'Atlántico Vivero — Video Corporativo', category: 'comercial', year: '2026' },
+    { id: '4-5_E_5l_6M', title: 'Video Publicitario — Peluquería', category: 'comercial', year: '2026' },
+    { id: 'ID8V3ozsg4U', title: 'Diseño de Paisajismo y Jardinería', category: 'comercial', year: '2026' },
+    { id: 'mO7NnPFTQ_w', title: 'Siembra de Palmera Cica', category: 'comercial', year: '2026' },
+    { id: 'F3M56WMArdA', title: 'Video Publicitario — Productor Musical', category: 'comercial', year: '2026' },
+    { id: 'MOE5XQrHFMk', title: 'Jornada de Siembra — Colegio San José', category: 'comercial', year: '2026' },
+
+    
     // —— Nuevos videos Documentales / Narrativos ——
     { id: '30NJK92MX-M', title: 'NABOHEAD — Pompeya (Edición Narrativa)', category: 'cortometraje', year: '2026' },
     { id: 'a48V8wBbVQk', title: 'NABOHEAD — Contenido Narrativo', category: 'cortometraje', year: '2026' },
